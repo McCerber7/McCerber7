@@ -55,8 +55,8 @@ EN | Developer and security researcher.
 
 <br>
 
-<img src="https://img.shields.io/badge/Reverse_Engineering-4CC9F0?style=for-the-badge&logo=ghidra&logoColor=0A1A2E&labelColor=0A1A2E" alt="Reverse Engineering" />
-<img src="https://img.shields.io/badge/Malware_Analysis-5B8DEF?style=for-the-badge&logo=virustotal&logoColor=FFFFFF&labelColor=0A1A2E" alt="Malware Analysis" />
+<img src="https://img.shields.io/badge/Reverse_Engineering-4CC9F0?style=for-the-badge&logo=ghidra&logoColor=0A1A2E&labelColor=0A1A2E" alt="Learning Reverse Engineering" />
+<img src="https://img.shields.io/badge/Binary_Analysis-5B8DEF?style=for-the-badge&logo=virustotal&logoColor=FFFFFF&labelColor=0A1A2E" alt="Binary Analysis" />
 <img src="https://img.shields.io/badge/Linux-8BE9FF?style=for-the-badge&logo=linux&logoColor=0A1A2E&labelColor=0A1A2E" alt="Linux" />
 <img src="https://img.shields.io/badge/Git-4CC9F0?style=for-the-badge&logo=git&logoColor=0A1A2E&labelColor=0A1A2E" alt="Git" />
 
@@ -72,7 +72,7 @@ EN | Developer and security researcher.
 
 <br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=McCerber7&hide_border=true&background=0A1A2E&stroke=4CC9F0&ring=4CC9F0&fire=8BE9FF&currStreakLabel=4CC9F0&sideLabels=C9D6E8&dates=7F93AD&currStreakNum=8BE9FF&sideNums=C9D6E8" alt="Streak" />
+<img src="./streak.svg" alt="Contribution streak" width="900" />
 
 </div>
 
@@ -118,6 +118,8 @@ telegram  = https://t.me/McCerber7
 github    = https://github.com/McCerber7
 steam     = https://steamcommunity.com/id/McCerber7/
 discord   = https://discord.com/users/400618175173099521
+email     = maksimcerber6@gmail.com
+location  = Самара, Россия
 ```
 
 <div align="center">

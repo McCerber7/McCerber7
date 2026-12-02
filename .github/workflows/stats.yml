@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - "scripts/gen_stats.py"
+      - "scripts/gen_streak.py"
       - ".github/workflows/stats.yml"
 
 permissions:
@@ -28,14 +29,19 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/gen_stats.py
 
+      - name: Render streak.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/gen_streak.py
+
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats.svg
+          git add stats.svg streak.svg
           if git diff --staged --quiet; then
-            echo "stats.svg is up to date"
+            echo "cards are up to date"
           else
-            git commit -m "chore: refresh stats.svg"
+            git commit -m "chore: refresh profile cards"
             git push
           fi
