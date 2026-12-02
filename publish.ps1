@@ -9,8 +9,13 @@ $gh  = "C:\Program Files\GitHub CLI\gh.exe"
 Set-Location $PSScriptRoot
 
 Write-Host "==> Checking GitHub CLI auth..." -ForegroundColor Cyan
+$probe = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
 & $gh auth status *> $null
-if ($LASTEXITCODE -ne 0) {
+$authOk = ($LASTEXITCODE -eq 0)
+$ErrorActionPreference = $probe
+
+if (-not $authOk) {
     Write-Host ""
     Write-Host "GitHub CLI is not authenticated (token expired)." -ForegroundColor Yellow
     Write-Host "Run this first:" -ForegroundColor Yellow
@@ -35,8 +40,11 @@ if ($pending) {
 }
 
 $repoExists = $false
+$probe = $ErrorActionPreference
+$ErrorActionPreference = "Continue"
 & $gh repo view McCerber7/McCerber7 *> $null
-if ($LASTEXITCODE -eq 0) { $repoExists = $true }
+$repoExists = ($LASTEXITCODE -eq 0)
+$ErrorActionPreference = $probe
 
 $remotes = & $git remote
 if (-not $repoExists) {
