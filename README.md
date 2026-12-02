@@ -22,13 +22,13 @@
 ```console
 McCerber7@github
 ----------------
-RU | Разработчик и исследователь в области информационной безопасности.
+RU | Разработчик и юзер в области информационной безопасности.
 EN | Developer and security researcher.
 ```
 
-> **RU** — пишу на C#, JavaScript и Java, разбираю бинарники, изучаю внутренности вредоносного ПО и механизмы защиты. Люблю, когда код работает быстро, а система — предсказуемо.
+> **RU** — пишу на C#, JavaScript и Java, разбираю бинарники, изучаю внутренности вредоносного ПО и механизмы защиты.
 >
-> **EN** — I write C#, JavaScript and Java, dig through binaries, and study malware internals and defence mechanisms. I like code that runs fast and systems that behave predictably.
+> **EN** — I write C#, JavaScript and Java, dig through binaries, and study malware internals and defence mechanisms.
 
 ---
 
