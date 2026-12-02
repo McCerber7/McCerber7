@@ -8,10 +8,14 @@
 
 <br><br>
 
-<a href="https://t.me/McCerber7"><img src="https://img.shields.io/badge/Telegram-%40McCerber7-26A5E4?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117" alt="Telegram" /></a>
-<a href="https://github.com/McCerber7"><img src="https://img.shields.io/badge/GitHub-McCerber7-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=0D1117" alt="GitHub" /></a>
-<a href="https://steamcommunity.com/id/McCerber7/"><img src="https://img.shields.io/badge/Steam-Anal_Hunter-66C0F4?style=for-the-badge&logo=steam&logoColor=white&labelColor=0D1117" alt="Steam" /></a>
-<img src="https://img.shields.io/badge/Discord-no%20way%20without%20a%20shit-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0D1117" alt="Discord" />
+<a href="https://t.me/McCerber7"><img src="https://img.shields.io/badge/Telegram-McCerber7-4CC9F0?style=for-the-badge&logo=telegram&logoColor=0A1A2E&labelColor=0A1A2E" alt="Telegram" /></a>
+<a href="https://github.com/McCerber7"><img src="https://img.shields.io/badge/GitHub-McCerber7-8BE9FF?style=for-the-badge&logo=github&logoColor=0A1A2E&labelColor=0A1A2E" alt="GitHub" /></a>
+<a href="https://steamcommunity.com/id/McCerber7/"><img src="https://img.shields.io/badge/Steam-Anal_Hunter-5B8DEF?style=for-the-badge&logo=steam&logoColor=FFFFFF&labelColor=0A1A2E" alt="Steam" /></a>
+<a href="https://discord.com/users/400618175173099521"><img src="https://img.shields.io/badge/Discord-mccerber7-5865F2?style=for-the-badge&logo=discord&logoColor=FFFFFF&labelColor=0A1A2E" alt="Discord" /></a>
+
+<br><br>
+
+<img src="./avatar.png" alt="McCerber7 avatar" width="120" style="border-radius: 50%" />
 
 </div>
 
@@ -40,11 +44,11 @@ EN | Developer and security researcher.
 
 <br>
 
-<img src="https://img.shields.io/badge/C%23-39FF14?style=for-the-badge&logo=c-sharp&logoColor=0D1117&labelColor=0D1117" alt="C#" />
-<img src="https://img.shields.io/badge/JavaScript-39FF14?style=for-the-badge&logo=javascript&logoColor=0D1117&labelColor=0D1117" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Java-39FF14?style=for-the-badge&logo=openjdk&logoColor=0D1117&labelColor=0D1117" alt="Java" />
-<img src="https://img.shields.io/badge/Kotlin-39FF14?style=for-the-badge&logo=kotlin&logoColor=0D1117&labelColor=0D1117" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Python-39FF14?style=for-the-badge&logo=python&logoColor=0D1117&labelColor=0D1117" alt="Python" />
+<img src="https://img.shields.io/badge/C%23-4CC9F0?style=for-the-badge&logo=c-sharp&logoColor=0A1A2E&labelColor=0A1A2E" alt="C#" />
+<img src="https://img.shields.io/badge/JavaScript-5B8DEF?style=for-the-badge&logo=javascript&logoColor=FFFFFF&labelColor=0A1A2E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Java-4CC9F0?style=for-the-badge&logo=openjdk&logoColor=0A1A2E&labelColor=0A1A2E" alt="Java" />
+<img src="https://img.shields.io/badge/Kotlin-5B8DEF?style=for-the-badge&logo=kotlin&logoColor=FFFFFF&labelColor=0A1A2E" alt="Kotlin" />
+<img src="https://img.shields.io/badge/Python-8BE9FF?style=for-the-badge&logo=python&logoColor=0A1A2E&labelColor=0A1A2E" alt="Python" />
 
 <br><br>
 
@@ -52,10 +56,10 @@ EN | Developer and security researcher.
 
 <br>
 
-<img src="https://img.shields.io/badge/Reverse_Engineering-39FF14?style=for-the-badge&logo=ghidra&logoColor=0D1117&labelColor=0D1117" alt="Reverse Engineering" />
-<img src="https://img.shields.io/badge/Malware_Analysis-39FF14?style=for-the-badge&logo=virustotal&logoColor=0D1117&labelColor=0D1117" alt="Malware Analysis" />
-<img src="https://img.shields.io/badge/Linux-39FF14?style=for-the-badge&logo=linux&logoColor=0D1117&labelColor=0D1117" alt="Linux" />
-<img src="https://img.shields.io/badge/Git-39FF14?style=for-the-badge&logo=git&logoColor=0D1117&labelColor=0D1117" alt="Git" />
+<img src="https://img.shields.io/badge/Reverse_Engineering-4CC9F0?style=for-the-badge&logo=ghidra&logoColor=0A1A2E&labelColor=0A1A2E" alt="Reverse Engineering" />
+<img src="https://img.shields.io/badge/Malware_Analysis-5B8DEF?style=for-the-badge&logo=virustotal&logoColor=FFFFFF&labelColor=0A1A2E" alt="Malware Analysis" />
+<img src="https://img.shields.io/badge/Linux-8BE9FF?style=for-the-badge&logo=linux&logoColor=0A1A2E&labelColor=0A1A2E" alt="Linux" />
+<img src="https://img.shields.io/badge/Git-4CC9F0?style=for-the-badge&logo=git&logoColor=0A1A2E&labelColor=0A1A2E" alt="Git" />
 
 </div>
 
@@ -69,7 +73,7 @@ EN | Developer and security researcher.
 
 <br><br>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=McCerber7&hide_border=true&background=0D1117&stroke=39FF14&ring=39FF14&fire=FF073A&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=39FF14&sideNums=C9D1D9" alt="Streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=McCerber7&hide_border=true&background=0A1A2E&stroke=4CC9F0&ring=4CC9F0&fire=8BE9FF&currStreakLabel=4CC9F0&sideLabels=C9D6E8&dates=7F93AD&currStreakNum=8BE9FF&sideNums=C9D6E8" alt="Streak" />
 
 </div>
 
@@ -114,17 +118,21 @@ EN | Experience and skills
 telegram  = https://t.me/McCerber7
 github    = https://github.com/McCerber7
 steam     = https://steamcommunity.com/id/McCerber7/
-discord   = no way without a shit
+discord   = https://discord.com/users/400618175173099521
 ```
 
 <div align="center">
 
-<br>
+<a href="https://discord.com/users/400618175173099521"><img src="https://img.shields.io/badge/Discord-mccerber7-5865F2?style=for-the-badge&logo=discord&logoColor=FFFFFF&labelColor=0A1A2E" alt="Discord" /></a>
+<a href="https://t.me/McCerber7"><img src="https://img.shields.io/badge/Telegram-McCerber7-4CC9F0?style=for-the-badge&logo=telegram&logoColor=0A1A2E&labelColor=0A1A2E" alt="Telegram" /></a>
+<a href="https://steamcommunity.com/id/McCerber7/"><img src="https://img.shields.io/badge/Steam-Anal_Hunter-5B8DEF?style=for-the-badge&logo=steam&logoColor=FFFFFF&labelColor=0A1A2E" alt="Steam" /></a>
+
+<br><br>
 
 <sub><code>// exit 0 · <i>спасибо, что заглянул · thanks for stopping by</i></code></sub>
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=McCerber7&style=for-the-badge&color=39FF14&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=McCerber7&style=for-the-badge&color=4CC9F0&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>

@@ -19,12 +19,14 @@ API = "https://api.github.com"
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "stats.svg"
 
-GREEN = "#39FF14"
-DIM = "#8B949E"
-TEXT = "#C9D1D9"
-BG = "#0D1117"
-BORDER = "#30363D"
-TRACK = "#161B22"
+GREEN = "#4CC9F0"
+DIM = "#7F93AD"
+TEXT = "#C9D6E8"
+BG = "#0A1A2E"
+BORDER = "#1E4570"
+TRACK = "#122A45"
+ACCENT_2 = "#5B8DEF"
+GLOW = "#8BE9FF"
 
 MONO = "'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace"
 
@@ -92,15 +94,42 @@ def render(data: dict) -> str:
         f'viewBox="0 0 {W} {H}" role="img" aria-label="GitHub stats for {USER}">'
     )
     parts.append(
+        "<defs>"
+        '<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">'
+        f'<stop offset="0%" stop-color="#0A1A2E"/>'
+        f'<stop offset="55%" stop-color="#0B1423"/>'
+        f'<stop offset="100%" stop-color="#081220"/>'
+        "</linearGradient>"
+        '<linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">'
+        f'<stop offset="0%" stop-color="{GREEN}" stop-opacity="0"/>'
+        f'<stop offset="25%" stop-color="{GREEN}" stop-opacity="0.85"/>'
+        f'<stop offset="60%" stop-color="{GLOW}" stop-opacity="1"/>'
+        f'<stop offset="100%" stop-color="{ACCENT_2}" stop-opacity="0"/>'
+        "</linearGradient>"
+        '<linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">'
+        f'<stop offset="0%" stop-color="{GLOW}"/>'
+        f'<stop offset="100%" stop-color="{GREEN}"/>'
+        "</linearGradient>"
+        '<filter id="neon" x="-20%" y="-40%" width="140%" height="180%">'
+        '<feGaussianBlur stdDeviation="3" result="b"/>'
+        "<feMerge><feMergeNode in=\"b\"/><feMergeNode in=\"SourceGraphic\"/></feMerge>"
+        "</filter>"
+        "</defs>"
+    )
+    parts.append(
         "<style>"
         f".m {{ font-family: {MONO}; }}"
         "</style>"
     )
     parts.append(
-        f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" '
-        f'fill="{BG}" stroke="{BORDER}" stroke-width="2" />'
+        f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="12" '
+        f'fill="url(#bg)" stroke="{BORDER}" stroke-width="2" />'
     )
-    parts.append(f'<line x1="2" y1="48" x2="{W - 2}" y2="48" stroke="#1E3A24" stroke-width="2" />')
+    parts.append(
+        f'<path d="M14,1.5 H{W - 14} A12,12 0 0 1 {W - 1.5},14" fill="none" '
+        f'stroke="url(#rim)" stroke-width="2" />'
+    )
+    parts.append(f'<line x1="2" y1="48" x2="{W - 2}" y2="48" stroke="#173552" stroke-width="1.5" />')
 
     parts.append(
         f'<text x="{left_x}" y="31" class="m" font-size="13" fill="{GREEN}">'
@@ -141,16 +170,21 @@ def render(data: dict) -> str:
             f'<text x="{right_x}" y="{y}" class="m" font-size="13" fill="{TEXT}">{esc(name)}</text>'
         )
         parts.append(
-            f'<rect x="{bar_x}" y="{y - bar_h}" width="{bar_w}" height="{bar_h}" rx="2" fill="{TRACK}" />'
+            f'<rect x="{bar_x}" y="{y - bar_h}" width="{bar_w}" height="{bar_h}" rx="4" fill="{TRACK}" />'
         )
-        filled = max(2, round(bar_w * pct / 100))
+        filled = max(4, round(bar_w * pct / 100))
         parts.append(
-            f'<rect x="{bar_x}" y="{y - bar_h}" width="{filled}" height="{bar_h}" rx="2" fill="{GREEN}" />'
+            f'<rect x="{bar_x}" y="{y - bar_h}" width="{filled}" height="{bar_h}" rx="4" fill="url(#bar)" />'
         )
         parts.append(
             f'<text x="{bar_x + bar_w + 14}" y="{y}" class="m" font-size="12" fill="{DIM}">'
             f"{pct:.1f}%</text>"
         )
+
+    parts.append(
+        f'<text x="{W - 36}" y="{H - 18}" class="m" font-size="11" fill="{DIM}" '
+        f'text-anchor="end">// C# · JS · Java · reverse engineering</text>'
+    )
 
     parts.append("</svg>")
     return "\n".join(parts) + "\n"
