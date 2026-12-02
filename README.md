@@ -15,7 +15,6 @@
 
 <br><br>
 
-<img src="./avatar.png" alt="McCerber7 avatar" width="120" style="border-radius: 50%" />
 
 </div>
 

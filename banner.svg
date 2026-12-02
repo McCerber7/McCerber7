@@ -33,16 +33,6 @@
       <stop offset="100%" stop-color="#5B8DEF" />
     </linearGradient>
 
-    <linearGradient id="hair" x1="0" y1="0" x2="0.6" y2="1">
-      <stop offset="0%" stop-color="#A8C0D8" />
-      <stop offset="100%" stop-color="#6E87A8" />
-    </linearGradient>
-
-    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#2E3A72" />
-      <stop offset="100%" stop-color="#1B2350" />
-    </linearGradient>
-
     <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="10" />
     </filter>
@@ -56,16 +46,6 @@
         <feMergeNode in="SourceGraphic" />
       </feMerge>
     </filter>
-
-    <filter id="bolt" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="1.6" result="b" />
-      <feMerge>
-        <feMergeNode in="b" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-
-    <clipPath id="avatarClip"><circle cx="770" cy="150" r="92" /></clipPath>
   </defs>
 
   <!-- window shell -->
@@ -88,50 +68,51 @@
     <path d="M470,62 L488,118 L468,126 L494,196" />
   </g>
 
-  <!-- avatar: stylised portrait in the profile palette -->
-  <circle cx="770" cy="150" r="98" fill="none" stroke="#4CC9F0" stroke-opacity="0.22" stroke-width="2" filter="url(#soft)" />
-  <g clip-path="url(#avatarClip)">
-    <rect x="678" y="58" width="184" height="184" fill="#0E1A2B" />
-    <circle cx="770" cy="150" r="92" fill="#13253D" />
-    <!-- coat -->
-    <path d="M692,264 C702,218 724,196 770,196 C816,196 838,218 848,264 L850,290 L690,290 Z" fill="url(#coat)" />
-    <path d="M746,200 L770,246 L794,200 L782,196 L770,226 L758,196 Z" fill="#0E1A2B" opacity="0.85" />
-    <!-- neck -->
-    <path d="M754,182 L786,182 L790,202 L750,202 Z" fill="#B9A99A" />
-    <!-- head -->
-    <path d="M734,146 C734,120 750,106 770,106 C790,106 806,120 806,146 L806,160 C806,180 790,196 770,196 C750,196 734,180 734,160 Z" fill="#D2BEAC" />
-    <!-- hair -->
-    <path d="M730,154 C724,116 746,100 770,100 C796,100 816,118 810,154 L804,142 L798,154 L792,136 L784,150 L776,132 L768,148 L758,130 L750,146 L742,134 L736,150 Z" fill="url(#hair)" />
-    <path d="M734,154 L748,136 L744,170 L754,150 L752,182 L742,170 Z" fill="#8399B4" opacity="0.95" />
-    <path d="M806,152 L796,134 L800,170 L790,148 L792,180 L802,168 Z" fill="#8399B4" opacity="0.9" />
-    <!-- eyes -->
-    <ellipse cx="754" cy="162" rx="8" ry="6" fill="#8BE9FF" opacity="0.95" />
-    <ellipse cx="786" cy="162" rx="8" ry="6" fill="#8BE9FF" opacity="0.95" />
-    <circle cx="754" cy="162" r="3" fill="#1B3A63" />
-    <circle cx="786" cy="162" r="3" fill="#1B3A63" />
-    <!-- brows -->
-    <path d="M744,152 L764,150" stroke="#7C90A8" stroke-width="2.4" stroke-linecap="round" />
-    <path d="M776,150 L796,152" stroke="#7C90A8" stroke-width="2.4" stroke-linecap="round" />
-    <!-- mouth -->
-    <path d="M763,182 L777,182" stroke="#A89080" stroke-width="1.6" stroke-linecap="round" opacity="0.7" />
-    <!-- bolt -->
-    <path d="M800,94 L788,136 L800,140 L782,182" fill="none" stroke="#8BE9FF" stroke-width="3" stroke-linecap="round" filter="url(#bolt)" />
-  </g>
+  <!-- right panel: system fingerprint readout -->
+  <g>
+    <rect x="596" y="84" width="272" height="176" rx="10" fill="#0B1A2C" stroke="#1E4570" stroke-width="1.5" />
+    <path d="M596,94 A10,10 0 0 1 606,84 H858 A10,10 0 0 1 868,94 V106 H596 Z" fill="#102540" />
+    <line x1="596" y1="106" x2="868" y2="106" stroke="#1E4570" stroke-width="1.5" />
+    <text x="612" y="99" class="mono" font-size="9.5" fill="#7F93AD" letter-spacing="1.5">FINGERPRINT</text>
+    <circle cx="852" cy="95" r="3" fill="#4CC9F0" />
 
-  <!-- avatar frame -->
-  <circle cx="770" cy="150" r="92" fill="none" stroke="#4CC9F0" stroke-width="2.5" />
-  <circle cx="770" cy="150" r="98" fill="none" stroke="#3B82C4" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 7" />
+    <text x="612" y="128" class="mono" font-size="11" fill="#8FA7C4">root@target<tspan fill="#4CC9F0">:~#</tspan> ./recon --quiet</text>
+
+    <text x="612" y="150" class="mono" font-size="11" fill="#7F93AD">|--</text>
+    <text x="628" y="150" class="mono" font-size="11" fill="#C9D6E8">arch</text>
+    <text x="790" y="150" class="mono" font-size="11" fill="#4CC9F0" text-anchor="end">x64</text>
+
+    <text x="612" y="169" class="mono" font-size="11" fill="#7F93AD">|--</text>
+    <text x="628" y="169" class="mono" font-size="11" fill="#C9D6E8">stack</text>
+    <text x="790" y="169" class="mono" font-size="11" fill="#4CC9F0" text-anchor="end">C# · JS · Java</text>
+
+    <text x="612" y="188" class="mono" font-size="11" fill="#7F93AD">|--</text>
+    <text x="628" y="188" class="mono" font-size="11" fill="#C9D6E8">focus</text>
+    <text x="790" y="188" class="mono" font-size="11" fill="#4CC9F0" text-anchor="end">RE · malware</text>
+
+    <text x="612" y="207" class="mono" font-size="11" fill="#7F93AD">|--</text>
+    <text x="628" y="207" class="mono" font-size="11" fill="#C9D6E8">toolchain</text>
+    <text x="790" y="207" class="mono" font-size="11" fill="#4CC9F0" text-anchor="end">Ghidra · x64dbg</text>
+
+    <text x="612" y="226" class="mono" font-size="11" fill="#7F93AD">`--</text>
+    <text x="628" y="226" class="mono" font-size="11" fill="#C9D6E8">status</text>
+    <text x="790" y="226" class="mono" font-size="11" fill="#8BE9FF" text-anchor="end">[ ready ]</text>
+
+    <text x="612" y="247" class="mono" font-size="11" fill="#7F93AD">root@target<tspan fill="#4CC9F0">:~#</tspan></text>
+    <rect class="cursor" x="716" y="239" width="6" height="10" rx="1" fill="#4CC9F0" />
+  </g>
 
   <!-- content -->
   <text x="42" y="104" class="mono" font-size="15" fill="#4CC9F0">mccerber7@github:~$<tspan fill="#A8C0D8"> ./init --profile</tspan></text>
 
   <text x="40" y="168" class="mono" font-size="52" font-weight="700" fill="url(#title)" letter-spacing="2" filter="url(#neon)">McCerber7</text>
 
-  <text x="42" y="205" class="mono" font-size="14.5" fill="#C9D6E8">C# · JavaScript · Java · Reverse Engineering · Malware Analysis</text>
+  <text x="42" y="205" class="mono" font-size="15" fill="#C9D6E8">C# · JS · Java · Reverse Engineering</text>
 
   <!-- status line -->
   <circle cx="47" cy="234" r="4" fill="#4CC9F0" />
-  <text x="60" y="238" class="mono" font-size="13" fill="#8FA7C4">[ online ] · CTF · binary research · low-level tinkering</text>
+  <text x="60" y="238" class="mono" font-size="13" fill="#8FA7C4">[ online ] · CTF · binary research</text>
 
-  <text x="42" y="274" class="mono" font-size="15" fill="#7F93AD">mccerber7@github:~$<tspan class="cursor" fill="#4CC9F0"> █</tspan></text>
+  <text x="42" y="274" class="mono" font-size="15" fill="#7F93AD">mccerber7@github:~$</text>
+  <rect class="cursor" x="196" y="261" width="8" height="15" rx="1" fill="#4CC9F0" />
 </svg>
