@@ -65,16 +65,11 @@ EN | Developer and security researcher.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=McCerber7&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=C9D1D9&ring_color=39FF14" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=McCerber7&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=C9D1D9" alt="Top languages" />
+<img src="./stats.svg" alt="GitHub stats" width="900" />
 
 <br><br>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=McCerber7&hide_border=true&background=0D1117&stroke=39FF14&ring=39FF14&fire=FF073A&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=39FF14&sideNums=C9D1D9" alt="Streak" />
-
-<br><br>
-
-<img width="90%" src="https://github-profile-trophy.vercel.app/?username=McCerber7&theme=matrix&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt="Trophies" />
 
 </div>
 

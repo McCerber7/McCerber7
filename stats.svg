@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="GitHub stats for McCerber7">
+<style>.m { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }</style>
+<rect x="1" y="1" width="898" height="208" rx="10" fill="#0D1117" stroke="#30363D" stroke-width="2" />
+<line x1="2" y1="48" x2="898" y2="48" stroke="#1E3A24" stroke-width="2" />
+<text x="36" y="31" class="m" font-size="13" fill="#39FF14">mccerber7@github:~$ ./stats.sh</text>
+<text x="864" y="31" class="m" font-size="11" fill="#8B949E" text-anchor="end">updated 2026-12-02</text>
+<text x="36" y="76" class="m" font-size="11" fill="#8B949E" letter-spacing="2">STATS</text>
+<text x="36" y="104" class="m" font-size="12" fill="#8B949E">REPOS</text>
+<text x="186" y="104" class="m" font-size="17" font-weight="700" fill="#39FF14">3</text>
+<text x="36" y="132" class="m" font-size="12" fill="#8B949E">STARS</text>
+<text x="186" y="132" class="m" font-size="17" font-weight="700" fill="#39FF14">3</text>
+<text x="36" y="160" class="m" font-size="12" fill="#8B949E">FOLLOWERS</text>
+<text x="186" y="160" class="m" font-size="17" font-weight="700" fill="#39FF14">0</text>
+<text x="36" y="188" class="m" font-size="12" fill="#8B949E">ON GITHUB</text>
+<text x="186" y="188" class="m" font-size="17" font-weight="700" fill="#39FF14">6y</text>
+<text x="470" y="76" class="m" font-size="11" fill="#8B949E" letter-spacing="2">TOP LANGUAGES</text>
+<text x="470" y="104" class="m" font-size="13" fill="#C9D1D9">Python</text>
+<rect x="570" y="95" width="230" height="9" rx="2" fill="#161B22" />
+<rect x="570" y="95" width="124" height="9" rx="2" fill="#39FF14" />
+<text x="814" y="104" class="m" font-size="12" fill="#8B949E">53.7%</text>
+<text x="470" y="132" class="m" font-size="13" fill="#C9D1D9">Kotlin</text>
+<rect x="570" y="123" width="230" height="9" rx="2" fill="#161B22" />
+<rect x="570" y="123" width="105" height="9" rx="2" fill="#39FF14" />
+<text x="814" y="132" class="m" font-size="12" fill="#8B949E">45.9%</text>
+<text x="470" y="160" class="m" font-size="13" fill="#C9D1D9">Shell</text>
+<rect x="570" y="151" width="230" height="9" rx="2" fill="#161B22" />
+<rect x="570" y="151" width="2" height="9" rx="2" fill="#39FF14" />
+<text x="814" y="160" class="m" font-size="12" fill="#8B949E">0.4%</text>
+</svg>

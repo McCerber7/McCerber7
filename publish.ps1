@@ -6,6 +6,9 @@ $ErrorActionPreference = "Stop"
 $git = "C:\Program Files\Git\cmd\git.exe"
 $gh  = "C:\Program Files\GitHub CLI\gh.exe"
 
+# gh shells out to git, so make sure it is discoverable even when not on PATH
+$env:PATH = "C:\Program Files\Git\cmd;" + $env:PATH
+
 Set-Location $PSScriptRoot
 
 Write-Host "==> Checking GitHub CLI auth..." -ForegroundColor Cyan
@@ -50,6 +53,10 @@ $remotes = & $git remote
 if (-not $repoExists) {
     Write-Host "==> creating public repo McCerber7/McCerber7..." -ForegroundColor Cyan
     & $gh repo create McCerber7/McCerber7 --public --source=. --remote=origin --push
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host "Repo creation/push failed (exit $LASTEXITCODE)." -ForegroundColor Red
+        exit 1
+    }
 } else {
     if ($remotes -notcontains "origin") {
         & $git remote add origin "https://github.com/McCerber7/McCerber7.git"
