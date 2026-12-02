@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="McCerber7 — developer and security researcher">
+  <defs>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .cursor { animation: blink 1.2s steps(1) infinite; }
+      @keyframes blink { 0%, 60% { opacity: 1; } 60.01%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+    </style>
+    <filter id="neon" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#39FF14" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#39FF14" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- window -->
+  <rect x="1" y="1" width="898" height="268" rx="12" fill="#0D1117" stroke="#30363D" stroke-width="2" />
+
+  <!-- content area: flush with the title bar, rounded only at the bottom -->
+  <path d="M2,58 H898 V258 A10,10 0 0 1 888,268 H12 A10,10 0 0 1 2,258 Z" fill="url(#scan)" />
+
+  <!-- separator blended into the gradient -->
+  <line x1="2" y1="58" x2="898" y2="58" stroke="#1E3A24" stroke-width="2" />
+
+  <!-- title bar -->
+  <circle cx="30" cy="30" r="6" fill="#FF5F56" />
+  <circle cx="52" cy="30" r="6" fill="#FFBD2E" />
+  <circle cx="74" cy="30" r="6" fill="#27C93F" />
+  <text x="96" y="35" class="mono" font-size="13" fill="#8B949E">mccerber7@github: ~</text>
+
+  <!-- content -->
+  <text x="42" y="96" class="mono" font-size="15" fill="#39FF14">mccerber7@github:~$ whoami</text>
+
+  <text x="40" y="158" class="mono" font-size="50" font-weight="700" fill="#39FF14" letter-spacing="2" filter="url(#neon)">McCerber7</text>
+
+  <text x="42" y="198" class="mono" font-size="15" fill="#C9D1D9">C# · JavaScript · Java · Reverse Engineering · Malware Analysis</text>
+
+  <text x="42" y="236" class="mono" font-size="15" fill="#8B949E">mccerber7@github:~$<tspan class="cursor" fill="#39FF14"> █</tspan></text>
+</svg>
