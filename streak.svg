@@ -6,14 +6,14 @@
 <line x1="2" y1="44" x2="898" y2="44" stroke="#173552" stroke-width="1.5" />
 <text x="30" y="30" class="m" font-size="13" fill="#4CC9F0">mccerber7@github:~$ ./streak.sh</text>
 <text x="30" y="76" class="m" font-size="10" fill="#7F93AD" letter-spacing="2">CURRENT STREAK</text>
-<text x="30" y="118" class="m" font-size="30" font-weight="700" fill="#8BE9FF">1d</text>
+<text x="30" y="118" class="m" font-size="30" font-weight="700" fill="#8BE9FF">0d</text>
 <text x="240" y="76" class="m" font-size="10" fill="#7F93AD" letter-spacing="2">LONGEST STREAK</text>
 <text x="240" y="118" class="m" font-size="30" font-weight="700" fill="#8BE9FF">3d</text>
 <line x1="222" y1="62" x2="222" y2="124" stroke="#122A45" stroke-width="1.5" />
 <text x="450" y="76" class="m" font-size="10" fill="#7F93AD" letter-spacing="2">TOTAL CONTRIB.</text>
-<text x="450" y="118" class="m" font-size="30" font-weight="700" fill="#8BE9FF">16</text>
+<text x="450" y="118" class="m" font-size="30" font-weight="700" fill="#8BE9FF">20</text>
 <line x1="432" y1="62" x2="432" y2="124" stroke="#122A45" stroke-width="1.5" />
 <text x="660" y="76" class="m" font-size="10" fill="#7F93AD" letter-spacing="2">ACTIVE DAYS</text>
-<text x="660" y="118" class="m" font-size="30" font-weight="700" fill="#8BE9FF">4/365</text>
+<text x="660" y="118" class="m" font-size="30" font-weight="700" fill="#8BE9FF">5/365</text>
 <line x1="642" y1="62" x2="642" y2="124" stroke="#122A45" stroke-width="1.5" />
 </svg>
